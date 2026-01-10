@@ -1,0 +1,27 @@
+{
+  "name": "mnlnk/php-ex",
+  "description": "Небольшое дополнение к PHP. Надеюсь, когда-нибудь они это добавят в стандартную библиотеку.",
+  "version": "0.0.1",
+  "license": "MIT",
+  "type": "library",
+  "readme": "readme.md",
+  "keywords": [
+    "php",
+    "php-ex",
+    "utils",
+    "tools"
+  ],
+  "authors": [
+    {
+      "name": "mnlnk",
+      "email": "u.mnlnk@gmail.com",
+      "role": "developer"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Manuylenko\\Utils\\": "src"
+    }
+  }
+}
+
